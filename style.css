@@ -1,0 +1,175 @@
+body {
+    font-family: Roboto, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.hero, .header, .footer {
+    background-color: #1f2937;
+    color: #f9faf8;
+    display: flex;
+}
+
+
+
+
+.header {
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+    align-items: center;
+    height: 50px;
+    padding: 0 16px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+
+
+
+.hero {
+    justify-content: center;
+    padding: 50px 300px;
+    gap: 50px;
+}
+
+.left-elements {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.title {
+    display: flex;
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.text {
+    display: flex;
+    font-size: 18px;
+}
+
+button {
+    background-color: #3882f6;
+    color: #f9faf8;
+    border: 1px solid white;
+    padding: 8px;
+    width: 100px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.imagep {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 300px;
+}
+
+
+
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    padding: 16px 0 72px 0;
+    gap: 15px;
+}
+
+.boxes {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    flex-basis: 60px;
+    gap: 24px;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+}
+
+.title.info {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+}
+
+
+
+.quote {
+    background-color: #e5e7eb;
+    color: #1f2937;
+    padding: 100px 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote-text {
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+}
+
+.author {
+    display: flex;
+    font-size: 24px;
+    justify-content: flex-end;
+}
+
+
+
+
+.cta {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    background-color: #3882f6;
+    gap: 50px;
+    margin: 100px 350px;
+    border-radius: 10px;
+}
+
+.cta-text {
+    display: flex;
+    flex-direction: column;
+    color: #e5e7eb;
+}
+
+
+
+.footer {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    padding: 16px;
+}
+
+
+
+
+ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 10px;
+}
+
+a {
+    text-decoration: none;
+}
